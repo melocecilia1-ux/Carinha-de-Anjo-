@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="480" viewBox="0 0 620 480">
+<rect x="20" y="20" width="580" height="440" rx="45" fill="#fff8fb"/>
+<circle cx="500" cy="100" r="48" fill="#f7d8e7"/>
+<path d="M90 330 L90 190 L300 80 L510 190 L510 330 Z" fill="#e8b0cb"/>
+<path d="M65 195 L300 65 L535 195" fill="none" stroke="#9e5c7e" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="130" y="210" width="90" height="120" rx="9" fill="#fffaf7"/>
+<rect x="380" y="210" width="90" height="120" rx="9" fill="#fffaf7"/>
+<rect x="260" y="245" width="80" height="85" rx="8" fill="#a45b80"/>
+<circle cx="326" cy="288" r="4" fill="#ffe6b4"/>
+<rect x="155" y="235" width="40" height="48" fill="#c7dfeb"/>
+<rect x="405" y="235" width="40" height="48" fill="#c7dfeb"/>
+<path d="M0 350 Q130 315 260 355 T620 350 L620 480 L0 480 Z" fill="#dcebdc"/>
+<path d="M300 28 C278 4 250 31 300 68 C350 31 322 4 300 28" fill="#d77da7"/>
+<path d="M75 105 C60 88 42 108 75 132 C108 108 90 88 75 105" fill="#d77da7"/>
+<path d="M535 260 C520 243 502 263 535 287 C568 263 550 243 535 260" fill="#d77da7"/>
+<text x="300" y="405" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#75415d">Doce Horizonte</text>
+<text x="300" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#87516f">um lugar de amizade e descobertas</text>
+</svg>
